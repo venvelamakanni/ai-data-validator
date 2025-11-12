@@ -32,7 +32,7 @@ pip install ai-data-validator
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/ai-data-validator.git
+git clone https://github.com/venvelamakanni/ai-data-validator
 cd ai-data-validator
 ```
 
